@@ -6,7 +6,6 @@ I build agentic developer tools, local-first AI apps, and cloud/data projects.
 #### Selected projects
 - **[agy-clean-craft](https://github.com/Waxguillermo/agy-clean-craft)** — Polyglot Antigravity plugin, `PreToolUse` hooks, and read-only diff auditor.
 - **[Astropilote](https://github.com/Waxguillermo/Astropilote)** — Local-first Hybrid RAG & LangGraph copilot for astronomy and astrophotography planning.
-- **[gcp-capacity-hunter](https://github.com/Waxguillermo/gcp-capacity-hunter)** — Tooling to find available Google Cloud compute and accelerator capacity across zones.
 - **[mbti-graph-analytics](https://github.com/Waxguillermo/mbti-graph-analytics)** — Group compatibility network analysis from 16Personalities profiles.
 - **[Shazam-Time-Series-Project](https://github.com/Waxguillermo/Shazam-Time-Series-Project)** — Audio fingerprinting and time-series song recognition in Python.
 
